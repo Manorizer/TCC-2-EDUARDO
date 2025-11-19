@@ -1,0 +1,71 @@
+2025-10-27 00:01:26,012 - INFO - Aplicação iniciada
+2025-10-27 00:01:33,029 - INFO - Iniciando análise do vídeo: C:/Users/eduar/Desktop/TCC 2/SISTEMA/videos/video5.mp4
+2025-10-27 00:01:33,186 - INFO - Vídeo: 848x480, 29fps, 122 frames
+2025-10-27 00:01:33,186 - INFO - Fase 1: Detectando lado do arremesso...
+2025-10-27 00:01:36,696 - INFO - Detectado arremesso com braço ESQUERDO
+2025-10-27 00:01:36,696 - INFO - Fase 2: Processando análise biomecânica...
+2025-10-27 00:01:39,543 - INFO - Processamento de vídeo concluído. Iniciando análise de dados...
+2025-10-27 00:01:39,577 - INFO - Análise concluída: {'inicio_frame_original': 51, 'fim_frame_original': 77, 'duracao_frames_filtrados': 27, 'erro_alinhamento_x': 0.06329283500406008, 'lado_arremesso': 'esquerdo', 'fps': 29, 'confianca_media': 1.0, 'timestamp': '20251027_000133'}
+2025-10-27 00:01:39,579 - INFO - Análise concluída com sucesso!
+2025-10-27 00:12:37,624 - INFO - Aplicação iniciada
+2025-10-27 00:13:01,550 - INFO - Lado selecionado: esquerdo
+2025-10-27 00:13:02,779 - INFO - Lado selecionado: direito
+2025-10-27 00:13:09,026 - INFO - Iniciando análise do vídeo: C:/Users/eduar/Desktop/TCC 2/SISTEMA/videos/video5.mp4
+2025-10-27 00:13:09,026 - INFO - Lado selecionado: direito
+2025-10-27 00:13:09,174 - INFO - Vídeo: 848x480, 29fps, 122 frames
+2025-10-27 00:13:09,174 - INFO - Processando vídeo...
+2025-10-27 00:13:14,210 - INFO - Processamento de vídeo concluído. Iniciando análise de dados...
+2025-10-27 00:13:14,210 - INFO - Início do arremesso detectado no frame: 51
+2025-10-27 00:13:14,210 - INFO - Soltura da bola detectada no frame: 55
+2025-10-27 00:13:14,210 - INFO - Análise concluída: {'inicio_frame_original': 51, 'fim_frame_original': 55, 'duracao_frames_filtrados': 5, 'duracao_segundos': 0.1724137931034483, 'erro_alinhamento_x': 0.13150290317666138, 'lado_arremesso': 'direito', 'fps': 29, 'timestamp': '20251027_001309'}
+2025-10-27 00:13:14,210 - INFO - Análise concluída com sucesso!
+2025-10-27 00:18:59,916 - INFO - Aplicação iniciada
+2025-10-27 00:19:06,166 - INFO - Iniciando análise do vídeo: C:/Users/eduar/Desktop/TCC 2/SISTEMA/videos/video5.mp4
+2025-10-27 00:19:11,376 - INFO - Análise concluída com sucesso!
+2025-10-27 00:22:41,624 - INFO - Aplicação iniciada
+2025-10-27 00:22:46,484 - INFO - Iniciando análise do vídeo: C:/Users/eduar/Desktop/TCC 2/SISTEMA/videos/video5.mp4
+2025-10-27 00:22:51,951 - INFO - Análise concluída com sucesso!
+2025-10-27 00:27:11,120 - INFO - Aplicação iniciada
+2025-10-27 00:27:21,218 - INFO - Iniciando análise do vídeo: C:/Users/eduar/Desktop/TCC 2/SISTEMA/videos/video5.mp4
+2025-10-27 00:27:26,530 - INFO - Análise concluída com sucesso!
+2025-10-27 00:30:50,893 - INFO - Aplicação encerrada
+2025-10-27 00:30:59,636 - INFO - Aplicação iniciada
+2025-10-27 00:31:05,562 - INFO - Iniciando análise do vídeo: C:/Users/eduar/Desktop/TCC 2/SISTEMA/videos/video5.mp4
+2025-10-27 00:31:10,990 - ERROR - Erro durante análise: name 'frame_fim_arremesso' is not defined
+Traceback (most recent call last):
+  File "c:\Users\eduar\Desktop\TCC 2\SISTEMA\app.py", line 274, in executar_analise_completa
+    cap_plot.set(cv2.CAP_PROP_POS_FRAMES, frame_fim_arremesso)
+                                         ^^^^^^^^^^^^^^^^^^^
+NameError: name 'frame_fim_arremesso' is not defined
+2025-10-27 00:31:16,459 - INFO - Aplicação encerrada
+2025-10-30 21:39:57,281 - INFO - Aplicação iniciada
+2025-10-30 21:40:07,940 - INFO - Iniciando análise do vídeo: C:/Users/eduar/Desktop/TCC 2/SISTEMA/videos/video5.mp4
+2025-10-30 21:40:16,052 - ERROR - Erro durante análise: name 'frame_fim_arremesso' is not defined
+Traceback (most recent call last):
+  File "c:\Users\eduar\Desktop\TCC 2\SISTEMA\app.py", line 274, in executar_analise_completa
+    cap_plot.set(cv2.CAP_PROP_POS_FRAMES, frame_fim_arremesso)
+                                         ^^^^^^^^^^^^^^^^^^^
+NameError: name 'frame_fim_arremesso' is not defined
+2025-10-30 21:40:21,030 - INFO - Aplicação encerrada
+2025-10-30 21:41:06,544 - INFO - Aplicação iniciada
+2025-10-30 21:41:15,378 - INFO - Iniciando análise do vídeo: C:/Users/eduar/Desktop/TCC 2/SISTEMA/videos/video5.mp4
+2025-10-30 21:41:20,823 - INFO - Análise concluída com sucesso!
+2025-10-30 21:41:38,018 - INFO - Aplicação encerrada
+2025-10-30 23:46:48,913 - INFO - Aplicação iniciada
+2025-10-30 23:46:52,206 - INFO - Aplicação encerrada
+2025-10-30 23:47:16,806 - INFO - Aplicação iniciada
+2025-10-30 23:47:18,689 - INFO - Aplicação encerrada
+2025-10-30 23:49:32,984 - INFO - Aplicação iniciada
+2025-10-30 23:49:34,360 - INFO - Aplicação encerrada
+2025-10-30 23:50:15,925 - INFO - Aplicação iniciada
+2025-10-30 23:50:18,942 - INFO - Aplicação encerrada
+2025-10-31 00:05:34,361 - INFO - Aplicação iniciada
+2025-10-31 00:06:04,313 - INFO - Iniciando análise do vídeo: C:/Users/eduar/Desktop/TCC 2/SISTEMA/videos/video5.mp4
+2025-10-31 00:06:10,531 - INFO - Frame da soltura salvo como: videos/video5_SOLTURA_20251031_000604.png
+2025-10-31 00:06:10,531 - INFO - Análise concluída com sucesso!
+2025-11-02 02:14:56,650 - INFO - Aplicação iniciada
+2025-11-02 02:15:08,485 - INFO - Iniciando análise do vídeo: C:/Users/eduar/Desktop/TCC 2/SISTEMA/videos/wendell.mp4
+2025-11-02 02:15:16,584 - INFO - Frame da soltura salvo como: videos/wendell_SOLTURA_20251102_021508.png
+2025-11-02 02:15:16,584 - INFO - Análise concluída com sucesso!
+2025-11-02 18:24:49,059 - INFO - Aplicação iniciada
+2025-11-02 18:24:50,606 - INFO - Aplicação encerrada

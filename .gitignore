@@ -1,0 +1,22 @@
+# Ambiente Virtual
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyInstaller (Pastas geradas pelo executável)
+build/
+dist/
+*.spec
+
+# Vídeos e Imagens (Se forem muito grandes, evite subir)
+videos/
+videos_analisados/
+frames_para_validacao/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db

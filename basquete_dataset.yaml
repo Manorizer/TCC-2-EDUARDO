@@ -1,0 +1,5 @@
+train: ./dataset/images/train
+val: ./dataset/images/val
+nc: 1
+names: ['atleta']
+kpt_shape: [17, 3]  # 17 pontos-chave, 3 dimensões (x, y, visibilidade)
